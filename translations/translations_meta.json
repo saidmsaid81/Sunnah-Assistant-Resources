@@ -1,15 +1,15 @@
 [
   {
     "key": "arabic_moyassar",
-    "version": 2,
+    "version": 3,
     "source_version": "1.0.1",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "english_hilali_khan",
-    "version": 2,
+    "version": 3,
     "source_version": "1.1.3",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "english_saheeh",
@@ -19,15 +19,15 @@
   },
   {
     "key": "french_hameedullah",
-    "version": 4,
+    "version": 5,
     "source_version": "1.0.2",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "german_bubenheim",
-    "version": 2,
+    "version": 3,
     "source_version": "1.1.5",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "hausa_gummi",
@@ -67,15 +67,15 @@
   },
   {
     "key": "somali_yacob",
-    "version": 2,
+    "version": 3,
     "source_version": "1.0.27",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "spanish_garcia",
-    "version": 2,
+    "version": 3,
     "source_version": "1.0.2",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "swahili_barawani",
@@ -85,9 +85,9 @@
   },
   {
     "key": "tamil_omar",
-    "version": 2,
+    "version": 3,
     "source_version": "1.0.4",
-    "updated_at": "2026-12-16T17:22:10Z"
+    "updated_at": "2026-12-16T18:00:49Z"
   },
   {
     "key": "urdu_junagarhi",
