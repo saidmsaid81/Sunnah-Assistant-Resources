@@ -44,12 +44,17 @@ if [ -n "$changed_translation_zips" ]; then
             current_version="0"
         fi
 
+        current_source_version="$(jq -r --arg key "$key" 'map(select(.key == $key))[0].source_version // empty' "$translations_meta_file")"
         next_version="$((current_version + 1))"
         updated_at="$(date -u +"%Y-%m-%dT%H:%M:%SZ")"
         tmp_file="$(mktemp)"
 
-        jq --arg key "$key" --argjson version "$next_version" --arg updated_at "$updated_at" '
-            (map(select(.key != $key)) + [{key: $key, version: $version, updated_at: $updated_at}])
+        jq --arg key "$key" --argjson version "$next_version" --arg source_version "$current_source_version" --arg updated_at "$updated_at" '
+            (map(select(.key != $key)) + [
+                ({key: $key, version: $version}
+                + (if $source_version != "" then {source_version: $source_version} else {} end)
+                + {updated_at: $updated_at})
+            ])
             | sort_by(.key)
         ' "$translations_meta_file" > "$tmp_file"
 
