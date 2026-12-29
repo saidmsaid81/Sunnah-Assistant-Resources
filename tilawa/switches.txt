@@ -1,0 +1,3 @@
+recite=on
+similar_letters=on
+harakat=on
